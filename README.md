@@ -10,17 +10,17 @@ AgentDeck 面向这样的使用场景：PilotDeck 运行在通过 Tailscale 组�
 
 ## 下载
 
-当前首个统一版本：**[v0.7.9 Release](https://github.com/AhSir-GBA/AgentDeck/releases/latest)**
+当前最新版本：**[v0.7.10 Release](https://github.com/AhSir-GBA/AgentDeck/releases/latest)**
 
 | 平台 | 构建版本 | 资产文件 | 说明 |
 | --- | --- | --- | --- |
-| Android 8.0+ | v0.7.7 | [AgentDeck-v0.7.7-release.apk](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.9/AgentDeck-v0.7.7-release.apk) | 手机/平板客户端，release 构建 |
-| Windows 10/11 x64 | v0.7.9 | [AgentDeck-Setup-0.7.9-x64.exe](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.9/AgentDeck-Setup-0.7.9-x64.exe) | NSIS 安装版，支持快捷方式与卸载 |
-| Windows x64 | v0.7.9 | [AgentDeck-Portable-0.7.9-x64.exe](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.9/AgentDeck-Portable-0.7.9-x64.exe) | 免安装便携版 |
-| 对应源码 | v0.7.9 | [AgentDeck-v0.7.9-source.tar.gz](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.9/AgentDeck-v0.7.9-source.tar.gz) | GPL-3.0 要求的对应源码包（含 Android + 桌面端源码） |
-| 校验和 | v0.7.9 | [SHA256SUMS.txt](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.9/SHA256SUMS.txt) | 上述资产的 SHA-256 |
+| Android 8.0+ | v0.7.7 | [AgentDeck-v0.7.7-release.apk](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/AgentDeck-v0.7.7-release.apk) | 手机/平板客户端，release 构建 |
+| Windows 10/11 x64 | v0.7.10 | [AgentDeck-Setup-0.7.10-x64.exe](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/AgentDeck-Setup-0.7.10-x64.exe) | NSIS 安装版，支持快捷方式与卸载 |
+| Windows x64 | v0.7.10 | [AgentDeck-Portable-0.7.10-x64.exe](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/AgentDeck-Portable-0.7.10-x64.exe) | 免安装便携版 |
+| 对应源码 | v0.7.10 | [AgentDeck-v0.7.10-source.tar.gz](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/AgentDeck-v0.7.10-source.tar.gz) | GPL-3.0 要求的对应源码包（含 Android + 桌面端源码） |
+| 校验和 | v0.7.10 | [SHA256SUMS.txt](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/SHA256SUMS.txt) | 上述资产的 SHA-256 |
 
-**版本号说明**：公开 Release 使用统一版本号 `v0.7.9` 作为第一个发布版，同一个 Release 中放入当前最新的 Android 与 Windows 构建。Android 当前最新构建为 v0.7.7，Windows 桌面端当前最新构建为 v0.7.9；后续任一平台有新版本时，会以新的统一版本号发布新的 Release，并更新对应资产与源码包。
+**版本号说明**：公开 Release 使用统一版本号，同一个 Release 中放入当前最新的 Android 与 Windows 构建。Android 当前最新构建为 v0.7.7，Windows 桌面端当前最新构建为 v0.7.10；后续任一平台有新版本时，会以新的统一版本号发布新的 Release，并更新对应资产与源码包。
 
 ## 典型使用流程（PilotDeck + Tailscale）
 
@@ -78,6 +78,7 @@ AgentDeck 面向这样的使用场景：PilotDeck 运行在通过 Tailscale 组�
 ### Windows 桌面端
 
 - 多标签页 + 2/4/6 列自适应分屏（最多 6 列），支持调整页面列表、拖动重排标签、拖动列宽、恢复平分。
+- 每个分屏窗口显示节点标题栏；点击上方标签切换当前节点时，对应窗口会以主题色边框、标题栏高亮和“当前”标记明确标出。
 - 关闭窗口最小化到托盘；托盘可快速打开全部已开启节点。
 - 待确认提醒、任务完成/出错提醒、下载完成/失败提醒；支持系统通知、提示音、应用内提醒条与测试提醒。
 - 节点管理、节点启用/关闭、导入/导出节点配置（JSON，不包含网页登录态）。
@@ -95,10 +96,10 @@ AgentDeck 面向这样的使用场景：PilotDeck 运行在通过 Tailscale 组�
 
 ## 从源码构建
 
-源码包与仓库使用同一份代码。`v0.7.9` 源码包中：
+源码包与仓库使用同一份代码。`v0.7.10` 源码包中：
 
 - Android 源码位于 `app/`，版本号 `versionName = "0.7.7"`、`versionCode = 30`（`app/build.gradle.kts`）。
-- Windows 桌面端源码位于 `desktop/`，版本号 `0.7.9`（`desktop/package.json`）。
+- Windows 桌面端源码位于 `desktop/`，版本号 `0.7.10`（`desktop/package.json`）。
 
 ### Android
 
@@ -129,7 +130,7 @@ npm run test:packaged
 
 ## 版本与发布
 
-- 本项目以 `v0.7.9` 作为第一个统一公开版本；更新记录见 [CHANGELOG.md](CHANGELOG.md)。
+- 本项目以 `v0.7.9` 作为第一个统一公开版本，当前最新版本为 `v0.7.10`；更新记录见 [CHANGELOG.md](CHANGELOG.md)。
 - **公开仓库**（[AhSir-GBA/AgentDeck](https://github.com/AhSir-GBA/AgentDeck)）只放置发布说明、许可证与 Release 资产；每个 Release 同时附对应版本的源码压缩包，确保二进制接收者可以取得对应源码。
 - **私有仓库**保存完整源码、构建脚本与全部开发进度；开发分支/历史不对外公开，但已发布版本的对应源码会随每个公开 Release 提供。
 
