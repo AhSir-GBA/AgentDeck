@@ -1,10 +1,8 @@
-# AgentDeck（已归档）
-
-> **归档说明（2026-12-29）**：本仓库已归档并转为私有，不再公开发布。原有 Release 资产（安装包、源码包、校验文件）已完整迁移至私有归档仓库 `AhSir-GBA/AgentDeck-Private` 的 Releases 中。
->
-> 自 **v0.7.11** 起，AgentDeck 的许可调整为 **个人非商业使用免费、商业使用需购买授权**，详见私有仓库中的 `LICENSE`。已按 GPL-3.0 发布的 v0.7.9 / v0.7.10 副本仍按 GPL-3.0 适用于其已获得的副本。
+# AgentDeck
 
 **专用于 PilotDeck 的远程 Agent 控制台（Android + Windows）**
+
+> **仓库说明**：本公开仓库发布 AgentDeck 最新版本的安装包、功能与使用说明以及许可说明；完整源码、开发历史与源码包归档于私有仓库，不公开发布。
 
 AgentDeck 面向这样的使用场景：PilotDeck 运行在通过 Tailscale 组网的私有节点上，你需要在手机或 Windows 电脑上集中查看这些节点、远程继续/执行 Agent 任务，并在 Agent 等待确认、审批或任务结束时及时收到提醒。
 
@@ -14,17 +12,20 @@ AgentDeck 面向这样的使用场景：PilotDeck 运行在通过 Tailscale 组�
 
 ## 下载
 
-当前最新版本：**[v0.7.10 Release](https://github.com/AhSir-GBA/AgentDeck/releases/latest)**
+当前最新版本：**[v0.7.11 Release](https://github.com/AhSir-GBA/AgentDeck/releases/latest)**
 
 | 平台 | 构建版本 | 资产文件 | 说明 |
 | --- | --- | --- | --- |
-| Android 8.0+ | v0.7.7 | [AgentDeck-v0.7.7-release.apk](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/AgentDeck-v0.7.7-release.apk) | 手机/平板客户端，release 构建 |
-| Windows 10/11 x64 | v0.7.10 | [AgentDeck-Setup-0.7.10-x64.exe](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/AgentDeck-Setup-0.7.10-x64.exe) | NSIS 安装版，支持快捷方式与卸载 |
-| Windows x64 | v0.7.10 | [AgentDeck-Portable-0.7.10-x64.exe](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/AgentDeck-Portable-0.7.10-x64.exe) | 免安装便携版 |
-| 对应源码 | v0.7.10 | [AgentDeck-v0.7.10-source.tar.gz](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/AgentDeck-v0.7.10-source.tar.gz) | GPL-3.0 要求的对应源码包（含 Android + 桌面端源码） |
-| 校验和 | v0.7.10 | [SHA256SUMS.txt](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.10/SHA256SUMS.txt) | 上述资产的 SHA-256 |
+| Android 8.0+ | v0.7.8 | [AgentDeck-v0.7.8-release.apk](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.11/AgentDeck-v0.7.8-release.apk) | 手机/平板客户端，release 构建（versionCode 31） |
+| Windows 10/11 x64 | v0.7.11 | [AgentDeck-Setup-0.7.11-x64.exe](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.11/AgentDeck-Setup-0.7.11-x64.exe) | NSIS 安装版，支持快捷方式与卸载 |
+| Windows x64 | v0.7.11 | [AgentDeck-Portable-0.7.11-x64.exe](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.11/AgentDeck-Portable-0.7.11-x64.exe) | 免安装便携版 |
+| 校验和 | v0.7.11 | [SHA256SUMS.txt](https://github.com/AhSir-GBA/AgentDeck/releases/download/v0.7.11/SHA256SUMS.txt) | 上述资产的 SHA-256 |
 
-**版本号说明**：公开 Release 使用统一版本号，同一个 Release 中放入当前最新的 Android 与 Windows 构建。Android 当前最新构建为 v0.7.7，Windows 桌面端当前最新构建为 v0.7.10；后续任一平台有新版本时，会以新的统一版本号发布新的 Release，并更新对应资产与源码包。
+**版本号说明**：Release 使用统一版本号，同一个 Release 中放入当前最新的 Android 与 Windows 构建。Android 当前最新构建为 v0.7.8，Windows 桌面端当前最新构建为 v0.7.11；后续任一平台有新版本时，会以新的统一版本号发布新的 Release，并更新对应资产。
+
+> 对应源码包（`AgentDeck-v0.7.11-source.tar.gz`）归档于私有仓库，不随公开版本分发。
+
+> **许可变更**：自 v0.7.11 起，许可证调整为**个人非商业使用免费、商业/组织使用需购买商业授权**，详见 [LICENSING.md](LICENSING.md) 与 [LICENSE](LICENSE)。此前以 GPL-3.0-only 发布的 v0.7.9、v0.7.10 副本仍按 GPL-3.0 适用于其已获得的副本（全文见 [LICENSE-GPL-3.0](LICENSE-GPL-3.0)）。
 
 ## 典型使用流程（PilotDeck + Tailscale）
 
@@ -98,52 +99,36 @@ AgentDeck 面向这样的使用场景：PilotDeck 运行在通过 Tailscale 组�
 - **HTTPS**：Android 为兼容内网 `http://100.x.x.x` 节点允许明文流量；如果条件允许，请为 PilotDeck 配置 HTTPS 并优先使用 `https://` 地址。
 - **Windows 安装包**：安装包未使用商业代码签名证书，Windows SmartScreen 可能提示“未知发布者”。请核对 `SHA256SUMS.txt` 中的哈希后再运行。
 
-## 从源码构建
+## 源码说明
 
-源码包与仓库使用同一份代码。`v0.7.10` 源码包中：
+本公开仓库仅发布文档与安装包；完整源码、构建脚本与源码包归档于私有仓库，不随公开版本分发。当前版本源码对应信息：
 
-- Android 源码位于 `app/`，版本号 `versionName = "0.7.7"`、`versionCode = 30`（`app/build.gradle.kts`）。
-- Windows 桌面端源码位于 `desktop/`，版本号 `0.7.10`（`desktop/package.json`）。
+- Android：`versionName = "0.7.8"`、`versionCode = 31`（`app/build.gradle.kts`）。
+- Windows 桌面端：`0.7.11`（`desktop/package.json`）。
 
-### Android
-
-环境要求：JDK 17、Android SDK 35、Gradle Wrapper（仓库自带）。
-
-```bash
-# 签名密码通过环境变量提供；也可以在本机 signing/keystore.properties 中配置（不会被提交）
-export AGENTDECK_STORE_PASSWORD='...'
-export AGENTDECK_KEY_PASSWORD='...'
-./gradlew assembleRelease
-```
-
-release 密钥库与密码不随源码包分发；自行构建时请使用自己的签名密钥。构建产物位于 `app/build/outputs/apk/release/`。
-
-### Windows 桌面端
-
-环境要求：Windows x64、Node.js 22+。
-
-```powershell
-cd desktop
-npm ci
-npm test
-npm run dist
-npm run test:packaged
-```
-
-构建产物位于 `desktop/release/`（NSIS 安装版与 Portable 便携版）。Electron 相关许可文件（`LICENSE.electron.txt`、`LICENSES.chromium.html`）随桌面端安装目录一并分发。
+如需商业授权或源码相关咨询，请通过本仓库 [Issues](https://github.com/AhSir-GBA/AgentDeck/issues) 联系作者。
 
 ## 版本与发布
 
-- 本项目以 `v0.7.9` 作为第一个统一公开版本，当前最新版本为 `v0.7.10`；更新记录见 [CHANGELOG.md](CHANGELOG.md)。
-- **公开仓库**（[AhSir-GBA/AgentDeck](https://github.com/AhSir-GBA/AgentDeck)）只放置发布说明、许可证与 Release 资产；每个 Release 同时附对应版本的源码压缩包，确保二进制接收者可以取得对应源码。
-- **私有仓库**保存完整源码、构建脚本与全部开发进度；开发分支/历史不对外公开，但已发布版本的对应源码会随每个公开 Release 提供。
+- 本项目以 `v0.7.9` 作为第一个统一发布版本，当前最新版本为 `v0.7.11`；更新记录见 [CHANGELOG.md](CHANGELOG.md)。
+- **公开仓库**（本仓库 [AhSir-GBA/AgentDeck](https://github.com/AhSir-GBA/AgentDeck)）发布最新版本的安装包、功能与使用说明及许可说明，并通过 Releases 提供安装包与 `SHA256SUMS.txt` 校验文件；历史 `v0.7.9`、`v0.7.10` 的 GPL-3.0 Release 资产保留在历史 Release 中。
+- **私有仓库**（`AhSir-GBA/AgentDeck-Private`）保存完整源码、构建脚本、全部开发进度与源码包。
+
+## 授权（个人免费 / 商业授权）
+
+- **个人免费版**（默认，无需密钥）：个人非商业使用免费，最多 5 个节点；Windows 桌面版最多 4 列分屏。
+- **商业授权版**（购买并激活授权密钥后解锁）：最多 100 个节点、Windows 桌面版最多 6 列分屏，并允许企业/团队等商业或组织使用。
+- 激活方式：打开「设置（Android 为 权限与设置）→ 授权」，粘贴以 `ADK1.` 开头的商业授权密钥并点「激活授权」。授权离线校验，密钥只保存在本机。
+- 完整的免费/商用功能边界、商业使用定义与授权说明见 [LICENSING.md](LICENSING.md)。
 
 ## 许可证
 
-Copyright (C) 2026 AgentDeck contributors
+Copyright (c) 2026 AgentDeck. All rights reserved except as expressly granted.
 
-本项目采用 **GNU General Public License v3.0 only（GPL-3.0-only）** 授权。你可以依据自由软件基金会发布的 GNU 通用公共许可证第 3 版（仅限第 3 版）条款重新分发和/或修改本程序。
+自 **v0.7.11**（Windows 桌面端 0.7.11 / Android 0.7.8）起，本项目采用 **个人非商业使用免费、商业/组织使用需购买商业授权** 的许可协议，全文见 [LICENSE](LICENSE)。
 
-全文见 [LICENSE](LICENSE)。每个公开 Release 的 `AgentDeck-v<版本>-source.tar.gz` 为对应二进制构建的完整源码包；如源码包缺失或无法下载，请通过公开仓库的 Issues 联系维护者。
+此前以 GPL-3.0-only 发布的 v0.7.9、v0.7.10 副本仍按 GPL-3.0 适用于其已获得的副本（全文见 [LICENSE-GPL-3.0](LICENSE-GPL-3.0)）。本协议不撤销、不改变已取得副本所适用的 GPL 权利。
+
+商业授权购买与咨询：请通过本仓库 [Issues](https://github.com/AhSir-GBA/AgentDeck/issues) 或作者公布的联系方式联系。
 
 PilotDeck、Tailscale、Electron、Chromium、Android 等名称与商标归各自权利人所有。AgentDeck 是独立的配套工具，与上述项目的官方无隶属关系。
