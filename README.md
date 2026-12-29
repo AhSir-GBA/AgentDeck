@@ -1,4 +1,8 @@
-# AgentDeck
+# AgentDeck（已归档）
+
+> **归档说明（2026-12-29）**：本仓库已归档并转为私有，不再公开发布。原有 Release 资产（安装包、源码包、校验文件）已完整迁移至私有归档仓库 `AhSir-GBA/AgentDeck-Private` 的 Releases 中。
+>
+> 自 **v0.7.11** 起，AgentDeck 的许可调整为 **个人非商业使用免费、商业使用需购买授权**，详见私有仓库中的 `LICENSE`。已按 GPL-3.0 发布的 v0.7.9 / v0.7.10 副本仍按 GPL-3.0 适用于其已获得的副本。
 
 **专用于 PilotDeck 的远程 Agent 控制台（Android + Windows）**
 
