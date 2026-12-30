@@ -1,13 +1,26 @@
 # 更新记录
 
-Release 使用统一版本号；Android 与 Windows 桌面端在同一个 Release 中保留各自的实际构建版本号。
+Release 按平台分为两个独立系列，各自使用本平台的版本号，互不混用：
+- **Android**：标签 `android-v<版本>`，Release 标题 `Android v<版本>`，仅包含 APK 与 `SHA256SUMS.txt`。
+- **Windows 桌面端**：标签 `windows-v<版本>`，Release 标题 `Windows v<版本>`，包含 Setup / Portable、对应源码包与 `SHA256SUMS.txt`。
+
+此前统一版本 `v0.7.9`~`v0.7.11` 的 Release 已拆分迁移到上述两个系列：Android 为 `android-v0.7.7`~`android-v0.7.9`，Windows 为 `windows-v0.7.9`~`windows-v0.7.11`。
+
+## Android v0.7.9 — 2026-12-30
+
+**Android 0.7.9（versionCode 32）**
+
+- **修复设置页滑动不顺畅、按钮/开关需要点几下才生效**：移除设置页根 `Surface` 在 `PointerEventPass.Final` 阶段无条件 `consume()` 触摸事件的逻辑（该逻辑会让 Compose 点击/拖拽检测器把手势判定为被拦截而取消）；改为只监听不消费的全屏触摸占位，继续防止触摸穿透到底层 WebView。
+- **触控目标优化**：设置卡片操作按钮与缓存上限选项高度从 36dp 调整为 40dp，降低误触和点不中概率。
+- 版本号 `versionCode 32 / versionName 0.7.9`。
+- **Release**：独立 Android Release `android-v0.7.9`（`AgentDeck-v0.7.9-release.apk` + `SHA256SUMS.txt`），与 Windows 桌面端 Release 分开管理。
 
 ## v0.7.11 — 2026-12-29
 
 **Android 0.7.8（versionCode 31） · Windows 桌面端 0.7.11**
 
 - **许可调整**：自本版本起改为**个人非商业使用免费、商业/组织使用需购买商业授权**；协议见 `LICENSE`，功能边界分析见 `LICENSING.md`。此前以 GPL-3.0-only 发布的 v0.7.9 / v0.7.10 副本继续适用 GPL-3.0（`LICENSE-GPL-3.0`）。
-- **发布仓库**：公开仓库 `AhSir-GBA/AgentDeck` 继续作为最新版本的发布页，发布安装包、功能与使用说明及许可说明；完整源码与源码包统一归档在私有仓库 `AhSir-GBA/AgentDeck-Private`。
+- **发布仓库**：公开仓库 `AhSir-GBA/AgentDeck` 继续作为最新版本的发布页，发布安装包、对应版本源码包、功能与使用说明及许可说明；完整源码与开发历史归档在私有仓库 `AhSir-GBA/AgentDeck-Private`。
 - **个人免费版 / 商业授权版**：
   - 个人免费版（默认，无需密钥）：最多 5 个节点，Windows 桌面版最多 4 列分屏。
   - 商业授权版（激活商业授权密钥后）：最多 100 个节点，Windows 桌面版解锁 6 列分屏，并允许商业/组织使用。
@@ -16,7 +29,7 @@ Release 使用统一版本号；Android 与 Windows 桌面端在同一个 Releas
   - 新增节点、批量添加、导入配置均受节点上限约束（超出时给出提示）；已有超出上限的旧配置保留不丢数据，但不能再继续新增；无商业授权时 6 列分屏按钮显示为锁定并提示需要商业授权。
   - 桌面端节点管理显示当前授权版本与节点上限；关于信息更新为 Desktop 0.7.11 / 基于 Android 0.7.8。
 - **Android 0.7.8**：新增授权校验、节点上限拦截、授权激活/移除 UI；版本号 versionCode 31 / versionName 0.7.8。
-- **Release 资产**：Android v0.7.8 APK、Windows 桌面端 v0.7.11 安装版/便携版与 `SHA256SUMS.txt`（发布于公开仓库 `AhSir-GBA/AgentDeck` 的 v0.7.11 Release；对应源码包归档于私有仓库，不随公开版本分发）。
+- **Release 资产**：Android v0.7.8 APK、Windows 桌面端 v0.7.11 安装版/便携版与 `SHA256SUMS.txt`（原发布于统一版本 v0.7.11 Release；现已拆分迁移为 `android-v0.7.8` 与 `windows-v0.7.11`，对应源码包随 `windows-v0.7.11` Release 提供）。
 
 ## v0.7.10 — 2026-12-28
 
