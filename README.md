@@ -118,7 +118,7 @@ AgentDeck 面向这样的使用场景：PilotDeck 运行在通过 Tailscale 组�
 
 - Release 按平台分为两个独立系列：Android 使用标签 `android-v<版本>`，当前最新为 `android-v0.7.9`；Windows 桌面端使用标签 `windows-v<版本>`，当前最新为 `windows-v0.7.11`。更新记录见 [CHANGELOG.md](CHANGELOG.md)。
 - **公开仓库**（本仓库 [AhSir-GBA/AgentDeck](https://github.com/AhSir-GBA/AgentDeck)）发布各平台最新版本的安装包、对应源码包、功能与使用说明及许可说明，并通过对应平台 Release 提供 `SHA256SUMS.txt` 校验文件；公开仓仅保留已启用节点限制的版本（Android `android-v0.7.8`、`android-v0.7.9`，Windows `windows-v0.7.11`）。早期无限使用版本（Android `android-v0.7.7`、Windows `windows-v0.7.9`、`windows-v0.7.10`）及其 GPL-3.0 历史资产已移至私有仓库归档，公开仓不再提供下载。
-- **私有仓库**（`AhSir-GBA/AgentDeck-Private`）保存完整源码、构建脚本、全部开发进度与源码包。
+
 
 ## 授权（个人免费 / 商业授权）
 
