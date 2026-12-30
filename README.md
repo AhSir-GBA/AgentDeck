@@ -29,6 +29,8 @@ AgentDeck 面向这样的使用场景：PilotDeck 运行在通过 Tailscale 组�
 
 > 对应源码包随各平台 Release 提供；完整开发历史归档于私有仓库。
 
+> **节点限制说明**：公开仓仅提供已启用个人免费 / 商业授权限制的版本——个人免费版最多 5 个节点（Windows 桌面端 4 列分屏），商业授权版最多 100 个节点（Windows 桌面端 6 列分屏）。早期无限制版本（Android v0.7.7、Windows v0.7.9、v0.7.10）已移至私有仓库归档，公开仓不再提供下载。
+
 > **许可变更**：自 v0.7.11 起，许可证调整为**个人非商业使用免费、商业/组织使用需购买商业授权**，详见 [LICENSING.md](LICENSING.md) 与 [LICENSE](LICENSE)。此前以 GPL-3.0-only 发布的 v0.7.9、v0.7.10 副本仍按 GPL-3.0 适用于其已获得的副本（全文见 [LICENSE-GPL-3.0](LICENSE-GPL-3.0)）。
 
 ## 典型使用流程（PilotDeck + Tailscale）
@@ -115,7 +117,7 @@ AgentDeck 面向这样的使用场景：PilotDeck 运行在通过 Tailscale 组�
 ## 版本与发布
 
 - Release 按平台分为两个独立系列：Android 使用标签 `android-v<版本>`，当前最新为 `android-v0.7.9`；Windows 桌面端使用标签 `windows-v<版本>`，当前最新为 `windows-v0.7.11`。更新记录见 [CHANGELOG.md](CHANGELOG.md)。
-- **公开仓库**（本仓库 [AhSir-GBA/AgentDeck](https://github.com/AhSir-GBA/AgentDeck)）发布各平台最新版本的安装包、对应源码包、功能与使用说明及许可说明，并通过对应平台 Release 提供 `SHA256SUMS.txt` 校验文件；历史 `v0.7.9`、`v0.7.10` 的 GPL-3.0 资产已迁移到对应平台系列 Release 中。
+- **公开仓库**（本仓库 [AhSir-GBA/AgentDeck](https://github.com/AhSir-GBA/AgentDeck)）发布各平台最新版本的安装包、对应源码包、功能与使用说明及许可说明，并通过对应平台 Release 提供 `SHA256SUMS.txt` 校验文件；公开仓仅保留已启用节点限制的版本（Android `android-v0.7.8`、`android-v0.7.9`，Windows `windows-v0.7.11`）。早期无限使用版本（Android `android-v0.7.7`、Windows `windows-v0.7.9`、`windows-v0.7.10`）及其 GPL-3.0 历史资产已移至私有仓库归档，公开仓不再提供下载。
 - **私有仓库**（`AhSir-GBA/AgentDeck-Private`）保存完整源码、构建脚本、全部开发进度与源码包。
 
 ## 授权（个人免费 / 商业授权）
