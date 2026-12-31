@@ -1,8 +1,11 @@
 # 更新记录
 
-Release 按平台分为两个独立系列，各自使用本平台的版本号，互不混用：
-- **Android**：标签 `android-v<版本>`，Release 标题 `Android v<版本>`，仅包含 APK 与 `SHA256SUMS.txt`。
-- **Windows 桌面端**：标签 `windows-v<版本>`，Release 标题 `Windows v<版本>`，包含 Setup / Portable、对应源码包与 `SHA256SUMS.txt`。
+## Android v0.7.10 / Windows v0.7.12 — 2026-12-31
 
-此前统一版本 `v0.7.9`~`v0.7.11` 的资产已按平台拆分。公开仓仅保留已启用个人免费 / 商业授权限制的版本（Android `android-v0.7.8`、`android-v0.7.9`，Windows `windows-v0.7.11`）；早期无限节点/分屏版本（Android `android-v0.7.7`、Windows `windows-v0.7.9`、`windows-v0.7.10`）及其 GPL-3.0 源码包已移至私有仓库 `AhSir-GBA/AgentDeck-Private` 归档，不在公开仓发布。
+**Android 0.7.10（versionCode 33） · Windows 桌面端 0.7.12**
 
+- 商业授权改为按设备绑定（v2 密钥，不兼容旧版 v1 密钥，需重新签发）：单机绑定 1 台设备，多机授权可绑定多台设备（席位数 = 绑定设备数）。
+- 设置页（桌面端与 Android）新增「本机设备码」展示与复制，激活失败时提示本机设备码。
+- 授权离线校验，密钥仅保存在本机且只对绑定设备生效。
+
+历史版本与更新记录归档于私有仓库 [AhSir-GBA/AgentDeck-Private](https://github.com/AhSir-GBA/AgentDeck-Private)。
